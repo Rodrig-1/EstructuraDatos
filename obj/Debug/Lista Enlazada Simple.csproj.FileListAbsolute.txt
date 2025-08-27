@@ -1,0 +1,11 @@
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\bin\Debug\Lista Enlazada Simple.exe.config
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\bin\Debug\Lista Enlazada Simple.exe
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\bin\Debug\Lista Enlazada Simple.pdb
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\obj\Debug\Lista Enlazada Simple.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\obj\Debug\Lista_Enlazada_Simple.Form1.resources
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\obj\Debug\Lista_Enlazada_Simple.Properties.Resources.resources
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\obj\Debug\Lista Enlazada Simple.csproj.GenerateResource.cache
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\obj\Debug\Lista Enlazada Simple.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\obj\Debug\Lista Enlazada Simple.exe
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\obj\Debug\Lista Enlazada Simple.pdb
+C:\Users\UPN\Desktop\Estructura de Datos\Estruc de datos_17234\Lista Enlazada Simple\obj\Debug\Lista Enlazada Simple.exe.config
